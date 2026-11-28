@@ -117,6 +117,22 @@ export const siteImages = {
     caption: "ביקורת לקוח בוואטסאפ - תודה על חוות דעת מעמיקה ויסודית",
     page: "/",
   },
+  reviewLod: {
+    src: "/images/bikoret-bedek-bayit-lod-dira-chadasha.webp",
+    width: 502,
+    height: 179,
+    alt: "ביקורת בדק בית בוואטסאפ מחיים לאחר בדק בית לדירה חדשה בלוד - תודה על התגובה לנספח של מהנדס הקבלן",
+    caption: "ביקורת לקוח בוואטסאפ - בדק בית לדירה חדשה בלוד, תגובה לנספח של מהנדס הקבלן",
+    page: "/",
+  },
+  reviewAshdod: {
+    src: "/images/bikoret-bedek-bayit-ashdod-dira-chadasha.webp",
+    width: 413,
+    height: 140,
+    alt: "ביקורת בדק בית בוואטסאפ מאופיר לאחר בדק בית לדירה חדשה באשדוד - הלקוח היה מרוצה מאוד מהבדיקה",
+    caption: "ביקורת לקוח בוואטסאפ - בדק בית לדירה חדשה באשדוד, לקוח מרוצה מאוד מהבדיקה",
+    page: "/",
+  },
 } as const satisfies Record<string, SiteImage>
 
 export const allSiteImages: SiteImage[] = Object.values(siteImages)

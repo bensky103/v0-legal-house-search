@@ -119,8 +119,8 @@ export const siteImages = {
   },
   reviewLod: {
     src: "/images/bikoret-bedek-bayit-lod-dira-chadasha.webp",
-    width: 502,
-    height: 179,
+    width: 536,
+    height: 204,
     alt: "ביקורת בדק בית בוואטסאפ מחיים לאחר בדק בית לדירה חדשה בלוד - תודה על התגובה לנספח של מהנדס הקבלן",
     caption: "ביקורת לקוח בוואטסאפ - בדק בית לדירה חדשה בלוד, תגובה לנספח של מהנדס הקבלן",
     page: "/",

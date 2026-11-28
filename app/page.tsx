@@ -1610,8 +1610,8 @@ export default function HomePage() {
                     src="/images/bikoret-bedek-bayit-lod-dira-chadasha.webp"
                     alt="ביקורת בדק בית בוואטסאפ מחיים לאחר בדק בית לדירה חדשה בלוד - תודה על התגובה לנספח של מהנדס הקבלן"
                     title="ביקורת לקוח מחיים על בדק בית לדירה חדשה בלוד"
-                    width={502}
-                    height={179}
+                    width={536}
+                    height={204}
                     loading="lazy"
                     className="w-full h-auto object-cover"
                   />

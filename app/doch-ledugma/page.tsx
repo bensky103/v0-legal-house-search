@@ -3,6 +3,7 @@ import Link from "next/link"
 import { PrintButton } from "@/components/print-button"
 import { SiteFooterLinks } from "@/components/site-index"
 import { OG_IMAGE } from "@/lib/og-image"
+import { israelDateTime } from "@/lib/israel-datetime"
 
 const URL = "https://www.legalbedek.co.il/doch-ledugma"
 
@@ -160,8 +161,17 @@ export default function SampleReportPage() {
     description:
       "דוגמה אמיתית לדוח בדק בית וחוות דעת מומחה מדירה חדשה, לאחר הסתרת פרטים אישיים.",
     inLanguage: "he",
-    datePublished: "2026-07-01",
-    dateModified: "2026-07-01",
+    // Article needs an image for a rich result, and these two were the only
+    // article nodes on the site without one. Same picture the page already
+    // shares socially, so there is one image to keep correct, not two.
+    image: {
+      "@type": "ImageObject",
+      url: "https://www.legalbedek.co.il/images/binyanim-moderniim-israel-bedek-bayit.webp",
+      width: 1229,
+      height: 752,
+    },
+    datePublished: israelDateTime("2026-07-01"),
+    dateModified: israelDateTime("2026-07-01"),
     author: { "@type": "Person", name: "יגאל בנסקי", "@id": "https://www.legalbedek.co.il/#yigal-bensky" },
     publisher: { "@id": "https://www.legalbedek.co.il/#organization" },
     mainEntityOfPage: URL,

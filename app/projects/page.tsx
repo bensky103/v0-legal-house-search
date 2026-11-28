@@ -86,7 +86,12 @@ export default function ProjectsHubPage() {
     name: "פרויקטים חדשים לקראת מסירה - שירותי בדק בית",
     description:
       "רשימת פרויקטי בנייה חדשים בישראל הנמצאים בשלבי בנייה מתקדמת, אכלוס ומסירה, שבהם ניתן לבצע בדק בית מקצועי במועד מסירת הדירה מהקבלן.",
-    dateModified: featuredProjectsUpdated,
+    // No dateModified here. featuredProjectsUpdated is a year-month ("2026-10")
+    // because it drives the Hebrew "updated <month>" label visitors read, and a
+    // year-month is not a valid date-time - the same shape Search Console
+    // rejected on the videos. ItemList gains nothing from the property, so it is
+    // dropped rather than padded out with a day we do not have. The visible
+    // label is unaffected.
     numberOfItems: featuredProjects.length,
     itemListElement: featuredProjects.map((project, index) => ({
       "@type": "ListItem",

@@ -1,3 +1,5 @@
+import { israelDateTime } from "@/lib/israel-datetime"
+
 interface ArticleJsonLdProps {
   headline: string
   description: string
@@ -41,8 +43,11 @@ export function ArticleJsonLd({
       height: 1448,
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    ...(datePublished ? { datePublished } : {}),
-    ...(dateModified ? { dateModified } : {}),
+    // Through israelDateTime: a bare "YYYY-MM-DD" is the shape Search Console
+    // rejected on the videos - not a valid date-time, and no timezone - and all
+    // 42 article pages were emitting it too.
+    ...(datePublished ? { datePublished: israelDateTime(datePublished) } : {}),
+    ...(dateModified ? { dateModified: israelDateTime(dateModified) } : {}),
     author: {
       "@type": "Person",
       "@id": `${BASE_URL}/#yigal-bensky`,

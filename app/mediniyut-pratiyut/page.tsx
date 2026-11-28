@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { SiteFooterLinks } from "@/components/site-index"
 import { OG_IMAGE } from "@/lib/og-image"
+import { israelDateTime } from "@/lib/israel-datetime"
 
 const URL = "https://www.legalbedek.co.il/mediniyut-pratiyut"
 
@@ -40,7 +41,7 @@ const privacySchema = {
       description:
         "איזה מידע נאסף באתר, כיצד נעשה בו שימוש, שימוש בעוגיות וזכויות המשתמש.",
       inLanguage: "he",
-      dateModified: "2026-07-16",
+      dateModified: israelDateTime("2026-07-16"),
       isPartOf: { "@id": "https://www.legalbedek.co.il/#website" },
       about: { "@id": "https://www.legalbedek.co.il/#organization" },
     },

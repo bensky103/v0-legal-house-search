@@ -1,4 +1,5 @@
-import { videos, videoThumbLarge, videoEmbedUrl, videoUploadDateTime } from "@/lib/videos"
+import { videos, videoThumbLarge, videoEmbedUrl } from "@/lib/videos"
+import { israelDateTime } from "@/lib/israel-datetime"
 import { videoSlug } from "@/lib/video-pages"
 
 // Google video sitemap. Lists every embedded YouTube video under the page it
@@ -52,7 +53,7 @@ export function GET() {
             `      <video:description>${escapeXml(v.description)}</video:description>\n` +
             `      <video:player_loc>${escapeXml(videoEmbedUrl(v.id))}</video:player_loc>\n` +
             `      <video:duration>${v.durationSeconds}</video:duration>\n` +
-            `      <video:publication_date>${videoUploadDateTime(v.uploadDate)}</video:publication_date>\n` +
+            `      <video:publication_date>${israelDateTime(v.uploadDate)}</video:publication_date>\n` +
             `      <video:family_friendly>yes</video:family_friendly>\n` +
             `    </video:video>`,
         )

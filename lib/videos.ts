@@ -14,7 +14,11 @@ export interface SiteVideo {
   title: string
   /** Hebrew description for VideoObject schema and the page. */
   description: string
-  /** ISO upload date (YYYY-MM-DD), required by VideoObject schema. */
+  /**
+   * Upload date as YYYY-MM-DD. Stored date-only because that is all we know;
+   * `videoUploadDateTime` turns it into the full date-time with a timezone that
+   * both the schema and the video sitemap have to emit.
+   */
   uploadDate: string
   /**
    * Runtime in seconds, read off the video on YouTube (never estimated).
@@ -457,6 +461,43 @@ export const videoWatchUrl = (id: string) => `https://www.youtube.com/watch?v=${
  * indexable domain wins here.
  */
 export const videoEmbedUrl = (id: string) => `https://www.youtube.com/embed/${id}`
+/**
+ * `uploadDate` as a full ISO 8601 date-time carrying a timezone offset.
+ *
+ * Search Console reported two issues against every video: the uploadDate value
+ * was not a valid date-time, and it had no timezone. Both came from emitting the
+ * stored "YYYY-MM-DD" verbatim - Google wants a point in time for a video, not a
+ * calendar day. The sitemap had a date-time but pinned it to +00:00, which said
+ * the videos went up at 02:00 or 03:00 local.
+ *
+ * Midnight is the honest reading of a date-only value: the start of that day
+ * where the video was filmed and published. Israel moves its clocks at 02:00, so
+ * 00:00 is never inside a transition and the day's offset is unambiguous - +02:00
+ * in winter, +03:00 under daylight saving. The offset is derived from the date
+ * rather than hardcoded, and it is resolved in two passes because the first pass
+ * has to guess an instant before it can ask what the offset at that instant was.
+ */
+export function videoUploadDateTime(date: string): string {
+  const offsetAt = (utcMs: number): number => {
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Jerusalem",
+      timeZoneName: "longOffset",
+    }).formatToParts(new Date(utcMs))
+    const name = parts.find((part) => part.type === "timeZoneName")?.value ?? "GMT+00:00"
+    const match = /GMT([+-])(\d{2}):(\d{2})/.exec(name)
+    if (!match) return 0
+    return (match[1] === "-" ? -1 : 1) * (Number(match[2]) * 60 + Number(match[3]))
+  }
+
+  const utcMidnight = Date.parse(`${date}T00:00:00Z`)
+  const minutes = offsetAt(utcMidnight - offsetAt(utcMidnight) * 60_000)
+  const sign = minutes < 0 ? "-" : "+"
+  const abs = Math.abs(minutes)
+  const hh = String(Math.floor(abs / 60)).padStart(2, "0")
+  const mm = String(abs % 60).padStart(2, "0")
+  return `${date}T00:00:00${sign}${hh}:${mm}`
+}
+
 /** Runtime as an ISO 8601 duration ("PT41S", "PT1M16S") for VideoObject. */
 export const videoDurationISO = (seconds: number) => {
   const m = Math.floor(seconds / 60)
@@ -524,7 +565,7 @@ export function videoSchema(v: SiteVideo, pageUrl?: string) {
     name: v.title,
     description: v.description,
     thumbnailUrl: [videoThumbLarge(v)],
-    uploadDate: v.uploadDate,
+    uploadDate: videoUploadDateTime(v.uploadDate),
     duration: videoDurationISO(v.durationSeconds),
     embedUrl: videoEmbedUrl(v.id),
   }

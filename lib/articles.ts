@@ -373,6 +373,15 @@ export const articles: ArticleMeta[] = [
     relatedServices: ["bedek-bayit-lifnei-mesira", "bdikat-dira-yad-shniya", "bedek-bayit-lifnei-kniya"],
     relatedDefects: ["sdakim"],
   },
+  {
+    slug: "itur-nezilot-bedek-bayit",
+    title: "איתור נזילות — איך מוצאים את מקור הרטיבות",
+    description:
+      "כתם רטיבות מראה היכן המים יצאו, לא מהיכן הם נכנסו. מד לחות מתחם את האזור, מצלמה תרמית מראה את התבנית, שעון לחץ מבודד את צנרת המים ובלון חסימה בודק את הניקוז — ומקרה אמיתי של נזילה ממרפסת השכן שפגעה בתקרת המרפסת מתחתיה.",
+    datePublished: "2026-12-16",
+    relatedServices: ["itur-likuyey-bniya", "bdikat-dira-yad-shniya", "bedek-bayit-lifnei-mesira"],
+    relatedDefects: ["retivut", "itum", "mirpasot", "instalatzia"],
+  },
 ]
 
 export function getArticlesForDefect(defectSlug: string): ArticleMeta[] {

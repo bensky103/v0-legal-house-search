@@ -990,6 +990,48 @@ export const TECHULAT_RETIVUT_1555: ArticleImage[] = [
   },
 ]
 
+// One real leak, documented in the order the instruments were actually used:
+// visual, then moisture meter, then thermal camera. No `standard` field here on
+// purpose - there is no single ת״י that a leak-detection photo sits under, and
+// naming one that does not apply would be worse than naming none.
+export const ITUR_NEZILOT: ArticleImage[] = [
+  {
+    src: "/articles/likuyim/itur-nezila-mad-lachut-tikrat-mirpeset.webp",
+    title: "סריקת תקרת המרפסת במד לחות",
+    alt: "מומחה בדק בית סורק את תקרת המרפסת במד לחות לאיתור מקור נזילה, מול כתמי רטיבות והתקלפות צבע בתקרה",
+    caption:
+      "הכתמים וההתקלפות בתקרת המרפסת מראים היכן המים יצאו. הסריקה במד הלחות היא מה שמתחם את האזור הרטוב ומראה לאן הוא ממשיך — ושם מתחיל החיפוש אחר המקור.",
+  },
+  {
+    src: "/articles/likuyim/mad-lachut-kriaa-gvoha-tikrat-mirpeset-retiva.webp",
+    title: "קריאה קיצונית במד הלחות",
+    alt: "תקריב של מד לחות צמוד לתקרת מרפסת רטובה, המסך מציג קריאה גבוהה ונורית החיווי האדומה דולקת",
+    caption:
+      "מד הלחות צמוד לתקרה בתוך האזור הפגוע. המסך מציג 999 ונורית החיווי האדומה דולקת. זהו סולם יחסי: הוא עונה על השאלה היכן רטוב, לא על השאלה כמה מים יש שם.",
+  },
+  {
+    src: "/articles/likuyim/tzilum-matzlema-termit-tikrat-mirpeset-itur-nezila.webp",
+    title: "צילום התקרה במצלמה תרמית",
+    alt: "מומחה בדק בית מצלם את תקרת המרפסת במצלמה תרמית לאיתור הפרשי טמפרטורה המעידים על אזור לח",
+    caption:
+      "צילום תרמי של תקרת המרפסת, שהיא גם רצפת המרפסת של השכן מעליה. המצלמה אינה רואה מים אלא הפרשי טמפרטורה, ולכן היא מתחמת תבנית ואינה מוכיחה דבר בפני עצמה.",
+  },
+  {
+    src: "/articles/likuyim/tmuna-termit-retzuat-kor-tikrat-mirpeset.webp",
+    title: "רצועה קרה חוצה את התקרה",
+    alt: "תמונה תרמית של תקרת מרפסת ובה רצועה כהה וקרה יותר חוצה את השטח החם, סימן לאזור לח בתקרה",
+    caption:
+      "הפריים התרמי הראשון, בסולם של 13.5 עד 17.6 מעלות. רצועה כהה וקרה יותר חוצה את התקרה — אזור לח מתאדה ולכן מצטנן, וזו הרצועה שהפנתה את מד הלחות לנקודה הבאה.",
+  },
+  {
+    src: "/articles/likuyim/tmuna-termit-tavnit-retivut-tikrat-mirpeset.webp",
+    title: "תבנית הרטיבות בתמונה התרמית",
+    alt: "תמונה תרמית של תקרת מרפסת ובה כתם כהה וקר הנפרש בצורה לא סדירה, התבנית האופיינית לרטיבות מתפשטת",
+    caption:
+      "הפריים השני, בסולם צר יותר של 12.1 עד 16.2 מעלות. מרכז הכתם נמדד בכ-13.5 מעלות, כשלוש מעלות מתחת לסביבתו. הצורה הלא סדירה אופיינית למים שמתפשטים בחומר, ולא לגשר קור שקצוותיו ישרים.",
+  },
+]
+
 export const articleSitemapImages = [
   ...DEFECTS_DIRA_HADASHA.map((img) => ({ ...img, articleSlug: "bedek-bayit-dira-hadasha" })),
   ...DEFECTS_YAD_SHNIYA.map((img) => ({ ...img, articleSlug: "bedek-bayit-dira-yad-shniya" })),
@@ -1021,6 +1063,7 @@ export const articleSitemapImages = [
   ...MEDIDAT_TIYACH_1920.map((img) => ({ ...img, articleSlug: "taken-1920-tiyach-stiyot-mutarot" })),
   ...GSHARIM_TERMIIM_1045.map((img) => ({ ...img, articleSlug: "gsharim-termiim-taken-1045-ovesh" })),
   ...TECHULAT_RETIVUT_1555.map((img) => ({ ...img, articleSlug: "techulat-retivut-ritzuf-taken-1555" })),
+  ...ITUR_NEZILOT.map((img) => ({ ...img, articleSlug: "itur-nezilot-bedek-bayit" })),
 ].map((img) => ({
   loc: `${SITE_URL}${img.src}`,
   title: img.title,

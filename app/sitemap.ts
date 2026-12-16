@@ -437,6 +437,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      // Its own date rather than a bump of LAST_UPDATED: this article is new, but
+      // it did not change the body of every page on the site, and that is what the
+      // shared constant claims when it moves. A new URL gets crawled on its own.
+      url: "https://www.legalbedek.co.il/articles/itur-nezilot-bedek-bayit",
+      lastModified: new Date("2026-12-16"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     // NOTE: the article list above is written out by hand while lib/articles.ts is
     // the registry everything else reads. An article added to the registry does not
     // reach this file on its own - this entry was missing until the built sitemap was

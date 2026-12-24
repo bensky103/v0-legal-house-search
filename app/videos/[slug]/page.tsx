@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 import { videos, videoThumbLarge, videoSchema, videoWatchUrl } from "@/lib/videos"
 import { videoArticles, getVideoBySlug, allVideoSlugs, videoSlug } from "@/lib/video-pages"
 import { getVideoExtra } from "@/lib/video-content"
+import { getVideoDepth } from "@/lib/video-depth"
 import { getDefect } from "@/lib/defects"
 import { cities } from "@/lib/seo-locations"
 import { LiteYouTube } from "@/components/lite-youtube"
@@ -53,7 +54,13 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
 
   const article = videoArticles[video.id]
   const extra = getVideoExtra(video.id)
+  const depth = getVideoDepth(video.id)
   const defect = video.topic !== "general" ? getDefect(video.topic) : undefined
+
+  // The page's Q&A is authored across two files — lib/video-content.ts holds the first
+  // three questions, lib/video-depth.ts the rest — but a reader and the FAQPage schema
+  // should see one list, so they are joined here rather than rendered as two sections.
+  const faqItems = [...(extra?.faq ?? []), ...(depth?.faq ?? [])]
 
   // Deterministic internal city links (spread videos across cities).
   const idx = videos.findIndex((v) => v.id === video.id)
@@ -81,11 +88,11 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
   // FAQ schema only when this video has its own authored Q&A — the questions are
   // video-specific and do not repeat the defect guide's FAQ.
   const faqSchema =
-    extra && extra.faq.length > 0
+    faqItems.length > 0
       ? {
           "@context": "https://schema.org",
           "@type": "FAQPage",
-          mainEntity: extra.faq.map((f) => ({
+          mainEntity: faqItems.map((f) => ({
             "@type": "Question",
             name: f.question,
             acceptedAnswer: { "@type": "Answer", text: f.answer },
@@ -176,11 +183,37 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
           </section>
         )}
 
-        {extra && extra.faq.length > 0 && (
+        {depth && depth.findings.length > 0 && (
+          // What this check turns up in the field. The defect guide is organised by
+          // defect — symptoms, causes, standards — while this list is organised by
+          // inspection step, so the two describe the same subject without restating
+          // each other and the video page carries something of its own.
+          <section className="mt-10">
+            <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-4">
+              ממצאים אופייניים בבדיקה הזו
+            </h2>
+            <ul className="space-y-3">
+              {depth.findings.map((finding) => (
+                <li
+                  key={finding}
+                  className="flex gap-3 text-base text-gray-700 leading-relaxed"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="mt-2 h-2 w-2 shrink-0 rotate-45 bg-amber-500"
+                  />
+                  <span>{finding}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {faqItems.length > 0 && (
           <section className="mt-10">
             <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-4">שאלות נפוצות</h2>
             <div className="space-y-5">
-              {extra.faq.map((item) => (
+              {faqItems.map((item) => (
                 <div key={item.question} className="rounded-xl bg-white ring-1 ring-slate-200 p-5">
                   <h3 className="text-base md:text-lg font-bold text-gray-900 mb-2">{item.question}</h3>
                   <p className="text-base text-gray-700 leading-relaxed">{item.answer}</p>

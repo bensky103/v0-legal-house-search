@@ -217,6 +217,7 @@ const HOMEPAGE_REVIEWS = [
   { author: "חיים", body: "המון תודה, אני מאוד מעריך." },
   { author: "אופיר", body: "אין עליך. הוא היה מאוד מרוצה." },
   { author: "ברוך", body: "יגאל היקר תודה רבה על העבודה המקצועית, מודה לך מאוד מאוד." },
+  { author: "יואל", body: "יגאל איזה כיף שאנחנו עובדים איתך, איזו יסודיות וזריזות - שילוב מנצח!" },
 ]
 
 // EEAT — breadth of real-world inspection experience across property types.
@@ -1753,8 +1754,8 @@ export default function HomePage() {
                 <figure className="rounded-lg overflow-hidden border border-gray-200 shadow-sm">
                   <Image
                     src="/images/bikoret-bedek-bayit-tzur-yigal-bayit-prati.webp"
-                    alt="ביקורת בדק בית בוואטסאפ מלקוח לאחר בדק בית לבית פרטי יד שנייה בצור יגאל - יסודיות וזריזות"
-                    title="ביקורת לקוח על בדק בית לבית פרטי יד שנייה בצור יגאל"
+                    alt="ביקורת בדק בית בוואטסאפ מיואל לאחר בדק בית לבית פרטי יד שנייה בצור יגאל - יסודיות וזריזות"
+                    title="ביקורת לקוח מיואל על בדק בית לבית פרטי יד שנייה בצור יגאל"
                     width={420}
                     height={104}
                     loading="lazy"
@@ -1762,7 +1763,7 @@ export default function HomePage() {
                   />
                   <figcaption className="sr-only">ביקורת לקוח בוואטסאפ - בדק בית לבית פרטי יד שנייה בצור יגאל, יסודיות וזריזות</figcaption>
                 </figure>
-                <p className="font-semibold text-gray-900 mt-3">לקוח, בית פרטי יד שנייה בצור יגאל</p>
+                <p className="font-semibold text-gray-900 mt-3">יואל, בית פרטי יד שנייה בצור יגאל</p>
               </CardContent>
             </Card>
           </div>

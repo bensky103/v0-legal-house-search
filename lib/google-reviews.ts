@@ -16,9 +16,9 @@
 // A count that overstates the profile is a structured-data violation, not an
 // optimisation.
 
-/** Verified against the live Google Business Profile on 2026-11-09. */
+/** Verified against the live Google Business Profile on 2026-12-28: 5.0 from 56 ratings. */
 const FALLBACK_RATING_VALUE = "5.0"
-const FALLBACK_REVIEW_COUNT = 49
+const FALLBACK_REVIEW_COUNT = 56
 
 function positiveNumber(raw: string | undefined, fallback: number): number {
   const parsed = Number(raw)

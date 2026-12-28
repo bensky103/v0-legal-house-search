@@ -141,6 +141,14 @@ export const siteImages = {
     caption: "ביקורת לקוח בוואטסאפ - בדק בית לדירה חדשה מקבלן בבת ים, תודה על העבודה המקצועית",
     page: "/",
   },
+  reviewEmanuel: {
+    src: "/images/bikoret-bedek-bayit-emanuel-yad-shniya.webp",
+    width: 286,
+    height: 106,
+    alt: "ביקורת בדק בית בוואטסאפ מלקוח לאחר בדק בית לדירה יד שנייה בעמנואל - תודה רבה על הבדיקה",
+    caption: "ביקורת לקוח בוואטסאפ - בדק בית לדירה יד שנייה בעמנואל, תודה רבה על הבדיקה",
+    page: "/",
+  },
 } as const satisfies Record<string, SiteImage>
 
 export const allSiteImages: SiteImage[] = Object.values(siteImages)

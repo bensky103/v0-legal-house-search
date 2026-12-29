@@ -54,6 +54,7 @@ export default function AboutPage() {
           <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm md:text-base">
             <span className="bg-blue-700/50 px-4 py-2 rounded-full">מומחה מטעם איגוד המהנדסים ת.ז. 17253030</span>
             <span className="bg-blue-700/50 px-4 py-2 rounded-full">רישיון משרד העבודה: 1641507</span>
+            <span className="bg-blue-700/50 px-4 py-2 rounded-full">בוחן נזקי מים — מכון התקנים הישראלי</span>
           </div>
         </div>
       </header>
@@ -365,6 +366,7 @@ export default function AboutPage() {
             <div className="space-y-2 text-gray-300 mb-6">
               <p>הסמכת איגוד המהנדסים הישראלי ת.ז. 17253030</p>
               <p>רישיון משרד העבודה: 1641507</p>
+              <p>הכשרת בוחן נזקי מים — מכון התקנים הישראלי</p>
               <p>ניסיון רב באיתור ליקויי בנייה</p>
               <p>מומחיות בחוות דעת משפטיות</p>
               <p>שירותי בדק בית בכל הארץ - צפון, מרכז, דרום</p>

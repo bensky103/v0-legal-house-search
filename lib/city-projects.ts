@@ -98,6 +98,7 @@ export const cityProjects: Record<string, CityProject[]> = {
   "bat-yam": [
     { name: "תדהר במבצע סיני", area: "פינוי-בינוי בשכונת רמת יוסף" },
     { name: "הגיבורים בת ים", area: "כניסה לעיר" },
+    { name: "פרויקט יוספטל", area: "רחוב יוספטל" },
     { name: "אפטאון טאואר (Uptown)", area: "מתחם מעורב שימושים קרוב לחוף" },
     { name: "Blue 360", area: "פינוי-בינוי, מתחם נורדאו" },
     { name: "MOMENT", area: "מגורים חדשים, רחוב השבטים" },

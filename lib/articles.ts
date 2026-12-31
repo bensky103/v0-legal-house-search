@@ -382,6 +382,15 @@ export const articles: ArticleMeta[] = [
     relatedServices: ["itur-likuyey-bniya", "bdikat-dira-yad-shniya", "bedek-bayit-lifnei-mesira"],
     relatedDefects: ["retivut", "itum", "mirpasot", "instalatzia"],
   },
+  {
+    slug: "yibush-acharei-nezek-mayim",
+    title: "ייבוש אחרי נזק מים — למה הרצפה עדיין רטובה כשהיא נראית יבשה",
+    description:
+      "המים נעלמו מהעין אבל נשארו במצע שמתחת לריצוף. איך נעה רטיבות במבנה, שלושת התנאים שבלעדיהם הייבוש נתקע, מתי מתחילים התנאים להתפתחות עובש, ואיך בודקים במדידה — לא בהערכה — שהמבנה באמת יבש לפני שסוגרים אותו.",
+    datePublished: "2026-12-31",
+    relatedServices: ["itur-likuyey-bniya", "chavat-daat-mumche", "bdikat-dira-yad-shniya"],
+    relatedDefects: ["retivut", "ovesh", "itum", "ritzuf"],
+  },
 ]
 
 export function getArticlesForDefect(defectSlug: string): ArticleMeta[] {

@@ -990,6 +990,57 @@ export const TECHULAT_RETIVUT_1555: ArticleImage[] = [
   },
 ]
 
+// Six frames from drying jobs, in the order the article walks through them:
+// what the meter says, what it says next to mould, how a surface temperature is
+// taken, what a floor looks like thermally, and what water leaves behind at the
+// bottom of a wall and in a door frame. No `standard` field — none of these sits
+// under a single ת״י, and ת״י 1555 חלק 3 governs the bedding, not any of the
+// photos here.
+export const YIBUSH_NEZEK_MAYIM: ArticleImage[] = [
+  {
+    src: "/articles/likuyim/mad-lachut-kriaa-999-kir-tiyach-mitkalef.webp",
+    title: "קריאה בראש הסולם במד הלחות",
+    alt: "מד לחות צמוד לקיר עם טיח מתקלף, המסך מציג קריאה בראש הסולם ונורית החיווי דולקת - בדיקת רטיבות בבדק בית",
+    caption:
+      "מד הלחות צמוד לקיר בתוך האזור הפגוע, והמסך מציג את ראש הסולם. הטיח המתקלף סביבו הוא התוצאה, לא המקור. זהו סולם יחסי שעונה על השאלה היכן רטוב — לא על השאלה כמה מים יש שם.",
+  },
+  {
+    src: "/articles/likuyim/mad-lachut-basis-kir-ovesh-retivut.webp",
+    title: "מד לחות בבסיס קיר עם עובש",
+    alt: "מד לחות בבסיס קיר שבו טיח מתפורר וכתמי עובש כהים, המסך מציג קריאה בראש הסולם וחיווי רטוב - בדיקת רטיבות ועובש",
+    caption:
+      "אותה קריאה, הפעם בבסיס הקיר שבו כבר יש עובש וטיח מתפורר. זה הסדר הרגיל: החומר נשאר רטוב לאורך זמן, ורק אחר כך העובש מופיע על פניו. ניקוי פני השטח בלי לייבש את החומר מחזיר אותו לאותו מקום.",
+  },
+  {
+    src: "/articles/likuyim/medidat-temperaturat-mishtach-pinat-tikra-ibuy.webp",
+    title: "מדידת טמפרטורת משטח בפינת תקרה",
+    alt: "מד טמפרטורת משטח בלייזר מכוון לפינת תקרה למדידת טמפרטורת הקיר לבדיקת תנאי עיבוי - בדק בית רטיבות",
+    caption:
+      "מדידת טמפרטורת פני השטח בפינה, המקום שבו הקיר קר מכל סביבתו. המספר הזה לבדו אינו אומר דבר; מה שקובע הוא ההשוואה שלו לנקודת הטל של האוויר בחדר. כשהמשטח קר ממנה, המים יתעבו עליו גם בלי שום נזילה.",
+  },
+  {
+    src: "/articles/likuyim/tmuna-termit-ritzpa-kav-kar-basis-kir.webp",
+    title: "קו קר לאורך בסיס הקיר",
+    alt: "תמונה תרמית של רצפה ובה קו כהה וקר לאורך המפגש עם הקיר, סימן לאזור לח - איתור רטיבות במצלמה תרמית",
+    caption:
+      "תמונה תרמית של הרצפה. הקו הכהה לאורך המפגש עם הקיר קר מסביבתו, והאזור הזה הוא המועמד הראשון לבדיקה במד לחות. המצלמה אינה רואה מים אלא טמפרטורה, ולכן היא מתחמת תבנית ואינה מוכיחה דבר בפני עצמה.",
+  },
+  {
+    src: "/articles/likuyim/nezek-retivut-basis-kir-meal-hapanel.webp",
+    title: "נזק רטיבות בבסיס הקיר",
+    alt: "התנפחות והתקלפות של הטיח והצבע בבסיס קיר מעל הפנל, מסומנת במסגרת - נזק רטיבות שעולה מהרצפה",
+    caption:
+      "ההתנפחות וההתקלפות מרוכזות ברצועה שמעל הפנל, בגובה של סנטימטרים בודדים מעל הרצפה. זו התבנית האופיינית לרטיבות שעולה מהמצע כלפי מעלה, ולא לנזילה שיורדת מגובה.",
+  },
+  {
+    src: "/articles/likuyim/mashkof-delet-charud-tafuach-retivut-ritzpa.webp",
+    title: "משקוף ודלת שספגו מים",
+    alt: "תחתית משקוף דלת חלוד ומסגרת עץ תפוחה ומתקלפת בגובה הרצפה כתוצאה מרטיבות ממושכת - ליקוי אחרי נזק מים",
+    caption:
+      "תחתית המשקוף והעץ שלידו, בגובה הרצפה. פלדה שחלדה ועץ שתפח והתפרק אינם נזק של יום אחד אלא של רטיבות שנשארה. רכיבים כאלה ממשיכים להחזיק מים הרבה אחרי שהרצפה סביבם יבשה למגע.",
+  },
+]
+
 // One real leak, documented in the order the instruments were actually used:
 // visual, then moisture meter, then thermal camera. No `standard` field here on
 // purpose - there is no single ת״י that a leak-detection photo sits under, and
@@ -1064,6 +1115,7 @@ export const articleSitemapImages = [
   ...GSHARIM_TERMIIM_1045.map((img) => ({ ...img, articleSlug: "gsharim-termiim-taken-1045-ovesh" })),
   ...TECHULAT_RETIVUT_1555.map((img) => ({ ...img, articleSlug: "techulat-retivut-ritzuf-taken-1555" })),
   ...ITUR_NEZILOT.map((img) => ({ ...img, articleSlug: "itur-nezilot-bedek-bayit" })),
+  ...YIBUSH_NEZEK_MAYIM.map((img) => ({ ...img, articleSlug: "yibush-acharei-nezek-mayim" })),
 ].map((img) => ({
   loc: `${SITE_URL}${img.src}`,
   title: img.title,

@@ -1,7 +1,9 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ArticleLayout, ArticleH2, ArticleLead } from "@/components/article-layout"
+import { ArticleDefectGallery } from "@/components/article-defect-gallery"
 import { ArticleFaq } from "@/components/article-faq"
+import { YIBUSH_NEZEK_MAYIM } from "@/lib/article-images"
 
 export const metadata: Metadata = {
   title: "ייבוש אחרי נזק מים — למה הרצפה עדיין רטובה",
@@ -35,6 +37,9 @@ export const metadata: Metadata = {
     locale: "he_IL",
     url: "https://www.legalbedek.co.il/articles/yibush-acharei-nezek-mayim",
     siteName: "בדק בית Legal",
+    images: [
+      "https://www.legalbedek.co.il/articles/likuyim/mad-lachut-basis-kir-ovesh-retivut.webp",
+    ],
   },
   robots: "index, follow",
 }
@@ -203,6 +208,14 @@ export default function YibushAchareiNezekMayimArticle() {
         </Link>
         .
       </p>
+
+      <ArticleDefectGallery
+        eyebrow="תיעוד מהשטח"
+        badge="בדיקה"
+        heading="איך זה נראה בפועל"
+        intro="שש תמונות מבדיקות רטיבות: מה המכשירים מראים, ומה המים משאירים אחריהם בתחתית הקיר ובמשקוף."
+        items={YIBUSH_NEZEK_MAYIM}
+      />
 
       <ArticleH2>איך יודעים שבאמת יבש — זו מדידה, לא הערכה</ArticleH2>
       <p>

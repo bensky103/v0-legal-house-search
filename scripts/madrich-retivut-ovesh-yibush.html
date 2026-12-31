@@ -11,6 +11,11 @@
 
   The text mirrors app/articles/yibush-acharei-nezek-mayim/page.tsx. Change one and
   change the other, or the download stops matching the page it sits on.
+
+  The photos are JPEG copies under scripts/print-assets/, not the WebP files the
+  article uses, and that is deliberate: Chromium passes a JPEG through to the PDF
+  untouched (DCTDecode) but has to re-encode a WebP losslessly. Same three photos
+  from the WebP originals came to 1.8 MB; as JPEG the whole file is under 200 KB.
 -->
 <html lang="he" dir="rtl">
 <head>
@@ -124,6 +129,25 @@
   .contact .line { margin-bottom: 3px; }
 
   .fineprint { margin-top: 6mm; font-size: 9.2pt; color: #64748b; line-height: 1.6; }
+
+  figure {
+    margin: 6mm 0;
+    page-break-inside: avoid;
+  }
+  figure img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #cbd5e1;
+    display: block;
+  }
+  figcaption {
+    font-size: 9.6pt;
+    color: #475569;
+    line-height: 1.6;
+    padding-top: 4px;
+    border-top: 2px solid #1d4ed8;
+    margin-top: 5px;
+  }
 </style>
 </head>
 <body>
@@ -274,6 +298,15 @@
   </p>
 </div>
 
+<figure>
+  <img src="print-assets/mad-lachut-basis-kir-ovesh-retivut.jpg"
+       alt="מד לחות בבסיס קיר שבו טיח מתפורר וכתמי עובש כהים">
+  <figcaption>
+    מד לחות בבסיס קיר שבו כבר יש עובש וטיח מתפורר, והמסך מציג את ראש הסולם. זה הסדר
+    הרגיל: החומר נשאר רטוב לאורך זמן, ורק אחר כך העובש מופיע על פניו.
+  </figcaption>
+</figure>
+
 <h2>איך יודעים שבאמת יבש — זו מדידה, לא הערכה</h2>
 <p>
   ״נראה לי שזה כבר יבש״ היא המשפט היקר ביותר בתהליך הזה, כי מיד אחריו סוגרים את הרצפה.
@@ -304,6 +337,16 @@
   הם דווקא עולים, שאז המקור עדיין פעיל ואין טעם להמשיך לייבש לפני שמטפלים בו.
 </p>
 
+<figure>
+  <img src="print-assets/tmuna-termit-ritzpa-kav-kar-basis-kir.jpg"
+       alt="תמונה תרמית של רצפה ובה קו כהה וקר לאורך המפגש עם הקיר">
+  <figcaption>
+    תמונה תרמית של רצפה. הקו הכהה לאורך המפגש עם הקיר קר מסביבתו, וזה האזור שאליו
+    מופנית הבדיקה במד הלחות. המצלמה מודדת טמפרטורה ולא מים, ולכן היא מתחמת תבנית
+    ואינה מוכיחה דבר בפני עצמה.
+  </figcaption>
+</figure>
+
 <h2>שבע טעויות שעולות הכי הרבה כסף</h2>
 <ol>
   <li><strong>לצבוע מעל.</strong> צבע מכסה סימן ואינו עוצר מים. כל עוד החומר מאחוריו לח, הצבע יאבד אחיזה שוב — והפעם גם יסתיר את ההתקדמות.</li>
@@ -314,6 +357,15 @@
   <li><strong>לחדש ציפויים על מצע שלא התייצב.</strong> מצע שעדיין לח יכול להישאר בסביבה בסיסית שפוגעת בהידבקות של דבקים וציפויים, וכשל כזה מתגלה רק אחרי שהעבודה הסתיימה ושולמה.</li>
   <li><strong>לא לתעד בזמן אמת.</strong> התיעוד שאי אפשר להשיג בדיעבד הוא בדיוק זה שנדרש אחר כך — מול הקבלן, מול השכן או מול חברת הביטוח.</li>
 </ol>
+
+<figure>
+  <img src="print-assets/mashkof-delet-charud-tafuach-retivut-ritzpa.jpg"
+       alt="תחתית משקוף דלת חלוד ומסגרת עץ תפוחה בגובה הרצפה">
+  <figcaption>
+    תחתית משקוף ועץ שלידו, בגובה הרצפה. פלדה שחלדה ועץ שתפח והתפרק אינם נזק של יום
+    אחד אלא של רטיבות שנשארה — רכיבים כאלה מחזיקים מים הרבה אחרי שהרצפה סביבם יבשה.
+  </figcaption>
+</figure>
 
 <h2>מה כדאי לברר כבר בשיחה הראשונה</h2>
 <p>

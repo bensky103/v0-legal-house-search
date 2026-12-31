@@ -1041,10 +1041,13 @@ export const YIBUSH_NEZEK_MAYIM: ArticleImage[] = [
   },
 ]
 
-// One real leak, documented in the order the instruments were actually used:
-// visual, then moisture meter, then thermal camera. No `standard` field here on
-// purpose - there is no single ת״י that a leak-detection photo sits under, and
-// naming one that does not apply would be worse than naming none.
+// The instruments in the order the article discusses them. The first five frames
+// are one real leak, documented as the tools were actually used on it: visual,
+// then moisture meter, then thermal camera. The sixth is a pressure test from a
+// different job, added because the article devotes a section to the tool and had
+// no photo of it — its caption does not tie it to the balcony case. No `standard`
+// field here on purpose: there is no single ת״י that a leak-detection photo sits
+// under, and naming one that does not apply would be worse than naming none.
 export const ITUR_NEZILOT: ArticleImage[] = [
   {
     src: "/articles/likuyim/itur-nezila-mad-lachut-tikrat-mirpeset.webp",
@@ -1080,6 +1083,13 @@ export const ITUR_NEZILOT: ArticleImage[] = [
     alt: "תמונה תרמית של תקרת מרפסת ובה כתם כהה וקר הנפרש בצורה לא סדירה, התבנית האופיינית לרטיבות מתפשטת",
     caption:
       "הפריים השני, בסולם צר יותר של 12.1 עד 16.2 מעלות. מרכז הכתם נמדד בכ-13.5 מעלות, כשלוש מעלות מתחת לסביבתו. הצורה הלא סדירה אופיינית למים שמתפשטים בחומר, ולא לגשר קור שקצוותיו ישרים.",
+  },
+  {
+    src: "/articles/likuyim/shaon-lachatz-mayim-bdikat-tzanrat-itur-nezila.webp",
+    title: "בדיקת לחץ בצנרת המים",
+    alt: "שעון לחץ אנלוגי ושעון לחץ דיגיטלי המחוברים לקו צנרת מים סגור בבדיקת לחץ לאיתור נזילה, התצוגה מראה 4.55 בר",
+    caption:
+      "בדיקת לחץ בצנרת המים: הקו נסגר, הועלה בו לחץ והושאר עומד. התצוגה הדיגיטלית מראה 4.55 בר, והשעון האנלוגי לידה משמש גיבוי. המספר עצמו אינו הממצא — הממצא הוא האם הוא יורד לאורך זמן. מחוג יציב שולל את צנרת הלחץ כמקור, וירידה מעידה שהמים יוצאים ממנה.",
   },
 ]
 

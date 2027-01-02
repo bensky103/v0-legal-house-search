@@ -455,6 +455,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: "https://www.legalbedek.co.il/articles/likuyey-misgarot-mamad-bedek-bayit",
+      lastModified: new Date("2027-01-02"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     // NOTE: the article list above is written out by hand while lib/articles.ts is
     // the registry everything else reads. An article added to the registry does not
     // reach this file on its own - this entry was missing until the built sitemap was

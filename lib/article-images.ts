@@ -1041,6 +1041,70 @@ export const YIBUSH_NEZEK_MAYIM: ArticleImage[] = [
   },
 ]
 
+// Eight frames from ממ״ד inspections, ordered the way the article works through
+// the assembly: what is hidden inside the profile, what a gauge measures, the
+// locking hardware, the label, the finish and the threshold. No `standard` field:
+// the photos document findings, and pinning one ת״י to a photo would be narrower
+// than the text, which names the standard per defect instead.
+export const LIKUYEY_MISGAROT_MAMAD: ArticleImage[] = [
+  {
+    src: "/articles/likuyim/mamad-heeder-beton-milui-mishkof-chalon.webp",
+    title: "פתחי מילוי שלא נפתחו",
+    alt: "משקוף חלון ממ״ד מבחוץ ובו פתחי המילוי הייעודיים שלא נפתחו ולא מולאו בבטון - ליקוי במסגרות ממ״ד",
+    caption:
+      "פרופיל משקוף חלון הממ״ד מבחוץ. פתחי המילוי הייעודיים לא נפתחו, כלומר חלל הפרופיל נשאר ריק מבטון. זהו ליקוי שאי אפשר לראות אחרי הטיח, והוא פוגע גם באטימות וגם בחוזק של פריט המיגון.",
+  },
+  {
+    src: "/articles/likuyim/medidat-koach-hafaala-chalon-mamad-mad-niuton.webp",
+    title: "מדידת כוח הפעלה במד ניוטון",
+    alt: "מד כוח דיגיטלי מודד את הכוח הנדרש להפעלת חלון ממ״ד - בדיקת עמידה בכוח המרבי שמתיר התקן",
+    caption:
+      "כוח ההפעלה אינו עניין של תחושה אלא של מדידה. מד הכוח נמשך בקצה הידית ומראה כמה קילוגרמים נדרשים בפועל. חריגה מהערך שהתקן מתיר היא ממצא מדיד, ולכן קשה לחלוק עליו.",
+  },
+  {
+    src: "/articles/likuyim/medidat-koach-delet-mamad-leyad-horaot-hafaala.webp",
+    title: "מדידה ליד הוראות ההפעלה",
+    alt: "מדידת כוח הפעלה של דלת ממ״ד בעזרת מד כוח, לצד שלט הוראות ההפעלה המודבק על הדלת",
+    caption:
+      "אותה מדידה על הדלת, לצד שלט הוראות ההפעלה. השלט הוא חלק מהמוצר ולא קישוט: הוא מה שאמור לאפשר למי שנמצא בבית להפעיל את הדלת נכון, גם אם מעולם לא עשה זאת.",
+  },
+  {
+    src: "/articles/likuyim/briach-chalon-mamad-manganon-neila.webp",
+    title: "מנגנון הבריח של החלון",
+    alt: "מנגנון בריח ונעילה של חלון ממ״ד מקרוב, לבדיקת כניסת הבריחים לפתח הייעודי ותפקוד הנעילה",
+    caption:
+      "מנגנון הבריח הוא מה שהופך את החלון מאגף מתכת לפריט מיגון. נבדק שהבריחים נכנסים לפתח שלהם במשקוף לכל אורך טווח הכיוונון, ושהנעילה נעשית בקלות ובלי להיתקע.",
+  },
+  {
+    src: "/articles/likuyim/delet-mamad-lelo-tavit-yatzran.webp",
+    title: "דלת ממ״ד בלי תווית יצרן",
+    alt: "דלת ממ״ד ללא תווית יצרן על האגף - חסר הסימון המחייב של שם היצרן, שנת הייצור ומספר ההיתר",
+    caption:
+      "על האגף אין תווית יצרן. בלי הסימון אי אפשר לדעת מי ייצר את הדלת, אם הדגם מאושר ולמי פונים לתיקון שישמור על האישור. תווית שכוסתה בנייר דבק בזמן צביעה שווה, מבחינת הבדיקה, לתווית שאינה קיימת.",
+  },
+  {
+    src: "/articles/likuyim/chorim-gluyim-bemishkof-delet-mamad.webp",
+    title: "חורים גלויים במשקוף",
+    alt: "חורים גלויים של צירים וברגים בצד הלא מנוצל של משקוף דלת ממ״ד אוניברסלי - פגם גימור",
+    caption:
+      "משקוף אוניברסלי מיוצר עם הכנות לצירים בשני צדיו, כדי שאפשר יהיה לבחור את כיוון הפתיחה. הצד שלא נוצל נשאר פתוח לעין. זה אינו פגם בטיחותי, אבל זהו גימור לא גמור של מוצר שנמכר כגמור.",
+  },
+  {
+    src: "/articles/likuyim/saf-delet-mamad-mul-haritzuf-hasamuch.webp",
+    title: "הסף מול הריצוף הסמוך",
+    alt: "סף דלת ממ״ד במפגש עם הריצוף הסמוך - בדיקת הפרש גובה ומישוריות בהתקנת פריט המסגרות",
+    caption:
+      "המפגש בין סף הדלת לריצוף הסמוך. כאן נמדד הפרש הגובה, שתקן ההתקנה מגביל לסטייה של מילימטרים בודדים. הפרש גדול יותר מעיד שהריצוף בוצע במפלס אחר מזה שתוכנן, והוא משפיע על תנועת הדלת ועל האטימה.",
+  },
+  {
+    src: "/articles/likuyim/bdikat-chalon-mamad-bedek-bayit.webp",
+    title: "בדיקת חלון הממ״ד בשטח",
+    alt: "מומחה בדק בית בודק את חלון הממ״ד בדירה חדשה לפני מסירה מקבלן - איתור ליקויים במסגרות ממ״ד",
+    caption:
+      "בדיקת חלון הממ״ד בדירה לפני מסירה. סדר העבודה הוא קבוע: תחילה הפעלה בפועל, אחר כך מדידה, ואז בדיקת מה שנמצא בתוך הפרופיל ומאחורי הגימור — שם נמצאים הליקויים שלא רואים.",
+  },
+]
+
 // The instruments in the order the article discusses them. The first five frames
 // are one real leak, documented as the tools were actually used on it: visual,
 // then moisture meter, then thermal camera. The sixth is a pressure test from a
@@ -1126,6 +1190,7 @@ export const articleSitemapImages = [
   ...TECHULAT_RETIVUT_1555.map((img) => ({ ...img, articleSlug: "techulat-retivut-ritzuf-taken-1555" })),
   ...ITUR_NEZILOT.map((img) => ({ ...img, articleSlug: "itur-nezilot-bedek-bayit" })),
   ...YIBUSH_NEZEK_MAYIM.map((img) => ({ ...img, articleSlug: "yibush-acharei-nezek-mayim" })),
+  ...LIKUYEY_MISGAROT_MAMAD.map((img) => ({ ...img, articleSlug: "likuyey-misgarot-mamad-bedek-bayit" })),
 ].map((img) => ({
   loc: `${SITE_URL}${img.src}`,
   title: img.title,

@@ -391,6 +391,15 @@ export const articles: ArticleMeta[] = [
     relatedServices: ["itur-likuyey-bniya", "chavat-daat-mumche", "bdikat-dira-yad-shniya"],
     relatedDefects: ["retivut", "ovesh", "itum", "ritzuf"],
   },
+  {
+    slug: "likuyey-misgarot-mamad-bedek-bayit",
+    title: "ליקויים במסגרות ממ״ד — הדלת והחלון שאמורים להגן עליכם",
+    description:
+      "היעדר מילוי בטון בתוך פרופיל המשקוף, כוח פתיחה וסגירה מעל המותר בת״י 4422, בריחים שאינם נכנסים, אטם משוחרר, הפרש מפלס בסף, היעדר תווית יצרן ופגמי גימור. הליקויים הנפוצים במסגרות ממ״ד, איך מאתרים כל אחד מהם ומה אפשר לדרוש מהקבלן.",
+    datePublished: "2027-01-02",
+    relatedServices: ["bedek-bayit-lifnei-mesira", "itur-likuyey-bniya", "chavat-daat-mumche"],
+    relatedDefects: ["mamad", "chalonot", "dlatot", "i-hatama-lemifrat"],
+  },
 ]
 
 export function getArticlesForDefect(defectSlug: string): ArticleMeta[] {
